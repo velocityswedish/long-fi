@@ -687,7 +687,39 @@
     {
       "category": "Banking & Money",
       "date": "2026-12-03"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-04"
     }
   ],
-  "last_updated": "2026-12-03T04:05:14.438452"
+  "last_updated": "2026-12-04T05:24:20.423222"
 }
