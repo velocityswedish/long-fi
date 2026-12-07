@@ -17655,7 +17655,399 @@
       "transliteration": "SAIN TÄÄ nÄÄN PIE nen VOI ton",
       "category": "Joy",
       "generated_at": "2026-12-06T13:44:42.771689"
+    },
+    {
+      "english": "Do you want help with that?",
+      "finnish": "Haluatko apua tuossa, vai pärjäätkö itse?",
+      "transliteration": "Haluatko APUA tuossa, vai PÄRJÄÄTkö itse?",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Here, I’ll take care of the next step.",
+      "finnish": "Minä hoidan seuraavan vaiheen.",
+      "transliteration": "Minä HOIDAN seuraavan VAIHEEN.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "That’s a great idea, seriously.",
+      "finnish": "Tuo on tosi hyvä idea, ihan oikeasti.",
+      "transliteration": "Tuo on TOsi HYVÄ IDEa, ihan OIkeasti.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "You’re welcome, anytime.",
+      "finnish": "Ole hyvä, milloin vain.",
+      "transliteration": "Ole HYVÄ, MILLoin vain.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Let me carry that for you.",
+      "finnish": "Kannanko tuon puolestasi.",
+      "transliteration": "KANnanko tuon PuoLestasi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I’m proud of how you handled it.",
+      "finnish": "Olen ylpeä siitä, miten hoidit sen.",
+      "transliteration": "Olen YLPEÄ siitä, MITEN HOIDit sen.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Thanks for noticing the small things.",
+      "finnish": "Kiitos kun huomaat myös pienet asiat.",
+      "transliteration": "Kii tos kun HUOMaat myös PIENet asiat.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I practice the hard part daily",
+      "finnish": "Harjoittelen sitä vaikeaa osaa joka päivä",
+      "transliteration": "HarJOITtelen siTä vaiKeaa oSaa joka PÄIVÄ",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I can’t control results, only effort",
+      "finnish": "En voi hallita tuloksia, vain vaivannäköni",
+      "transliteration": "En voi HALLIta TUloksia, vain vaiVanNÄkÖni",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I keep going past the awkward moment",
+      "finnish": "Jatkan vielä sen hankalan hetken jälkeenkin",
+      "transliteration": "JATkan vieLÄ sen HANkalAn hetken JÄlkeenkin",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I return to it, even late",
+      "finnish": "Palaan siihen vielä myöhemminkin, vaikka myöhään",
+      "transliteration": "PAlAAN siiHEN vielÄ myöHemminkin, aIva vaikka MYÖhään",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "When progress is slow, I stay steady",
+      "finnish": "Kun kehitys on hidasta, pysyn tasaisena",
+      "transliteration": "Kun KEhiTYS on HIdasta, pysyn TA sai sena",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I don’t wait for motivation to start",
+      "finnish": "En odota motivaatiota, vaan aloitan silti",
+      "transliteration": "En oDOta moTIvaatiota, vaan ALoitan SILti",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I set one small promise and honor it",
+      "finnish": "Teen yhden pienen lupauksen ja pidän siitä kiinni",
+      "transliteration": "TEen yhDEN pieNen luPAuksen ja pidÄn siITÄ KINni",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Where are the lockers, please?",
+      "finnish": "Missä ovat säilytyslokerot, kiitos?",
+      "transliteration": "MISSÄ ovat säi-ly-tys-lo-ke-rot, Kii-tos?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Can I borrow a yoga mat?",
+      "finnish": "Voinko lainata joogamaton?",
+      "transliteration": "VOinko LAA-nat-a JOOGA-mat-on?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I need help with my breathing.",
+      "finnish": "Tarvitsen apua hengitykseen.",
+      "transliteration": "TAR-vit-sen APU-a HENGI-tyk-seen.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "How do I know my heart rate?",
+      "finnish": "Mistä näen sykkeeni?",
+      "transliteration": "MI-nes-tä NÄEN syk-keenI?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "What time is the class today?",
+      "finnish": "Mihin aikaan tunti alkaa tänään?",
+      "transliteration": "MI-hin AI-kaan TUN-ti al-kaa TÄÄ-nään?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I feel stiff, should I take it easy?",
+      "finnish": "Jäykistää, pitäisikö minun keventää?",
+      "transliteration": "JÄy-kis-tää, PI-täi-siikö mi-nun KEVEN-tää?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I can’t find the stretching area.",
+      "finnish": "En löydä venyttelytilaa.",
+      "transliteration": "EN löy-dä VENyt-te-ly-ti-laa.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I need help with my boarding group",
+      "finnish": "Tarvitsen apua boarding groupin kanssa",
+      "transliteration": "TARvitsEN apua boarding groupin KANSSA",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Can I check in at this desk",
+      "finnish": "Voinko tehdä lähtöselvityksen tässä pisteessä",
+      "transliteration": "VOINko teha LAHTOselvitYksen tassa PISTeessä",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Is there a restroom near here",
+      "finnish": "Onko täällä lähellä wc",
+      "transliteration": "ONko tääLLÄ lähellä WC",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "How do I get to security",
+      "finnish": "Miten pääsen turvatarkastukseen",
+      "transliteration": "MIten PAAsen TURvatarKasTUKseen",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Do you have free Wi-Fi here",
+      "finnish": "Onko täällä ilmainen Wi-Fi",
+      "transliteration": "ONko tääLLÄ ilMAINen Wi-Fi",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Where can I buy snacks",
+      "finnish": "Mistä saan naposteltavaa",
+      "transliteration": "MIstä saan NApostelTavaa",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Is the boarding almost starting",
+      "finnish": "Alkaako lähtöselvitys kohta",
+      "transliteration": "ALkaaKO LÄHtoSelvitys KOhta",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "What a change in the air today.",
+      "finnish": "Millaista vaihtelua ilmassa tänään onkin.",
+      "transliteration": "MillAISTA vaihTOLUA ilMAssa tOIsti onkin",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Is the rain moving your way?",
+      "finnish": "Onko sade liikkumassa sinun suuntaasi?",
+      "transliteration": "Otsko SAde liikkuMAsSA siNun SUUNtAAsi",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I hear thunder, do you too?",
+      "finnish": "Kuulen ukkosta, kuuletko sinäkin?",
+      "transliteration": "KUUlen UKkosta, KUUletko SI NÄkin",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "The wind is loud today.",
+      "finnish": "Tänään tuuli kuulostaa kovalta.",
+      "transliteration": "TÄnÄÄn TuuLI KuuLOstaa KOvalta",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Do you need sunglasses right now?",
+      "finnish": "Tarvitsetko aurinkolaseja juuri nyt?",
+      "transliteration": "TARvitsetko AUrinkolaseja JUuri nyt",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "This humidity makes everything feel thicker.",
+      "finnish": "Tämä ilmankosteus tekee olosta raskaamman.",
+      "transliteration": "TÄmÄ ilMAnKOsteus TEkee olon raskAAmmAn",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "It feels like a storm is brewing.",
+      "finnish": "Tuntuu siltä, että myrsky on tulossa.",
+      "transliteration": "TUNtuu silTA, ettÄ MYrsky ON tulossa",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Notice tension, then release it slowly",
+      "finnish": "Huomaa jännitys, ja hellitä se hitaasti.",
+      "transliteration": "Huomaa JÄNNITYS, ja HELLITÄ se HItaasti.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Inhale curiosity, exhale judgement",
+      "finnish": "Hengitä sisään uteliaisuutta, ulos arvostelua.",
+      "transliteration": "HENGITÄ siSÄÄN uTELIAIsuutta, ULOS ARVOSTELUA.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Let your eyes soften around the room",
+      "finnish": "Anna katseen pehmetä koko tilan ympärillä.",
+      "transliteration": "ANNA KATSEn PEHMETÄ KOKO tiLAN ympÄRILLÄ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Feel the air at your nostrils",
+      "finnish": "Tunnustele ilman kulkua sieraimissa.",
+      "transliteration": "TUNNUSTELE ILMAN kulkua SIERAimiSsa.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Thank your body for holding you",
+      "finnish": "Kiitä kehoasi siitä, että se kantaa sinua.",
+      "transliteration": "KIIThÄ keHOasi siITÄ, että se KAntaa SINUA.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Name five things you see",
+      "finnish": "Nimeä viisi asiaa, jotka näet.",
+      "transliteration": "NIMEÄ VII SI asiaa, JOTKA NÄET.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Choose one sound, then stay with it",
+      "finnish": "Valitse yksi ääni, ja pysy siinä.",
+      "transliteration": "VALITSE yksi ÄÄni, ja PYSY siiNÄ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I’m making room for wild ideas.",
+      "finnish": "Teen tilaa villeille ideoille.",
+      "transliteration": "Teen TI-laa VIL-liai i-DE-oille.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Let’s brainstorm with zero pressure today.",
+      "finnish": "Tehdään yhdessä ideointia ilman painetta.",
+      "transliteration": "TEh-dään YH-dessä IDE-oith-ta il-man PAi-ne-ta.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I’ll write badly on purpose, quickly.",
+      "finnish": "Kirjoitan tarkoituksella huonosti, nopeasti.",
+      "transliteration": "KI-rjoi-tan tar-KOI-tuk-sel-la HU-o-nos-ti, NO-pe-asti.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I test ideas in real life.",
+      "finnish": "Kokeilen ideoita käytännössä, ei vain paperilla.",
+      "transliteration": "KO-kei-len I-de-oita KAY-tän-nös-sä, ei VAIN pa-pe-ril-la.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "What if we steal from life?",
+      "finnish": "Entä jos varastamme suoraan elämästä?",
+      "transliteration": "EN-tä jos VARas-tam-me suo-RAAN e-LÄ-mäs-tä?",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I follow the messy first spark.",
+      "finnish": "Seuraan sotkuista ensikipinää.",
+      "transliteration": "SEU-raan sot-kuu-sta ENSI-ki-pi-nää.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I’m turning questions into sketches.",
+      "finnish": "Muutan kysymykset luonnoksiksi.",
+      "transliteration": "Muu-tan KYSy-myk-set LUON-nok-sik-si.",
+      "category": "Creativity",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Hope helps me breathe right now",
+      "finnish": "Toivo auttaa minua hengittämään juuri nyt.",
+      "transliteration": "ToiVO auTTaa minUA henGITtämään JUSsi nyt.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I can hope without forcing it",
+      "finnish": "Voin toivoa, vaikka en pakottaisi mitään.",
+      "transliteration": "VOin TOIvoa, vaIkka en pakOTtaiSI miTään.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Hope makes the next hour lighter",
+      "finnish": "Toivo tekee seuraavasta tunnista kevyemmän.",
+      "transliteration": "ToiVO teKEE seuRAavasta tunNIsTA KEVyemMÄN.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I hold on gently, not tightly",
+      "finnish": "Pidän kiinni lempeästi, en liian tiukasti.",
+      "transliteration": "P i dän KINni LEMpeästi, en LIIan TIIukasti.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Small hope, big difference today",
+      "finnish": "Pieni toivo, iso ero tänään.",
+      "transliteration": "PIeni TOiVO, iSO eRO tänÄÄn.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "Hope keeps my shoulders down",
+      "finnish": "Toivo pitää olkapäät alhaalla.",
+      "transliteration": "ToiVO PITää olkAPÄät alHAAlla.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T15:52:33.069805"
+    },
+    {
+      "english": "I choose hope, then I act",
+      "finnish": "Valitsen toivon, ja sitten toimin.",
+      "transliteration": "VALitSEN TOiVON, ja SITten TOi min.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T15:52:33.069805"
     }
   ],
-  "last_updated": "2026-12-06T13:44:42.771689"
+  "last_updated": "2026-12-07T15:52:33.069805"
 }
