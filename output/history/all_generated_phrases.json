@@ -20399,7 +20399,399 @@
       "transliteration": "KUUNTELE LAAJEMMIN, IKÄÄN KUIN SINULLA OLISI TILAA.",
       "category": "Mindfulness",
       "generated_at": "2026-12-13T19:18:13.116199"
+    },
+    {
+      "english": "Hope, meet me where I am.",
+      "finnish": "Toivo, tule luokseni juuri nyt.",
+      "transliteration": "Toivo, TULE luokseni JUSSI NYT.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I allow hope to soften me.",
+      "finnish": "Annan toivon pehmentää minua.",
+      "transliteration": "ANnan TOIVOn PEHmentää MINua.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Hope says, start with one breath.",
+      "finnish": "Toivo sanoo, aloita yhdellä hengityksellä.",
+      "transliteration": "Toivo SAnoo, ALOita YHdellä hengityKSelä.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I text back, but gently.",
+      "finnish": "Vastaan viestiin, rauhassa ja toivoa kantaen.",
+      "transliteration": "VAStaan VIEstiin, rauHASsa ja TOIvoa KANtaen.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Hope finds a way through noise.",
+      "finnish": "Toivo löytää reitin melun läpi.",
+      "transliteration": "Toivo LÖytää REiNin MElun LÄPi.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Tonight, I hope I sleep well.",
+      "finnish": "Tänä iltana toivon, että nukun hyvin.",
+      "transliteration": "TÄnä iltana TOIVon, etTÄ NUKun HYvin.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I choose hope over spiraling thoughts.",
+      "finnish": "Valitsen toivon, enkä jää pyörimään ajatuksissa.",
+      "transliteration": "VALitsen TOIvon, enkä JÄÄ pyöRİmään AJATuksissa.",
+      "category": "Hope",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Lovely weather, isn’t it, today?",
+      "finnish": "Ihana ilma, eikö vain, tänään?",
+      "transliteration": "IHAna ilMA, eIKö vaiN, TÄNÄÄN?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I’m surprised how calm it feels.",
+      "finnish": "Olen yllättynyt, miten rauhalliselta tämä tuntuu.",
+      "transliteration": "Olen yLLÄTetty, miTEN rauHALLISelta TÄMÄ tunTUU.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Do you feel the sun on you?",
+      "finnish": "Tuntuuko sinusta, että aurinko lämmittää?",
+      "transliteration": "tunTUUkO siNUsTA, etTÄ AUrinko LÄMMITtää?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "The sky looks higher than yesterday.",
+      "finnish": "Taivas näyttää tänään korkeammalta kuin eilen.",
+      "transliteration": "TAivas NÄYTTÄÄ TÄNÄÄn KORkeammalta kuin EIlen.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Is the rain steady, or just passing?",
+      "finnish": "Sateeko tasaisesti, vai tuleeko vain hetken?",
+      "transliteration": "SAteeko TASAISEsti, vai TULEEko VAIN HETken?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I think the clouds are thinning out.",
+      "finnish": "Luulen, että pilvet alkavat harventua.",
+      "transliteration": "LUUlen, etTÄ pilvet alKAVAT HARvenTUA.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "What’s it like in the shade?",
+      "finnish": "Millainen olo varjossa on?",
+      "transliteration": "MILlaiNEN oLO varJOSsa on?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I do crafts while listening to music.",
+      "finnish": "Teen käsitöitä samalla kun kuuntelen musiikkia.",
+      "transliteration": "Teen KÄSI-töi-tä sa-mal-la kun KUUN-telen MUSIikKIA.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I spend time sorting my books.",
+      "finnish": "Laitan kirjoja hyllyyn ja järjestelen niitä rauhassa.",
+      "transliteration": "LAITan KI-RJO-ja hyl-lyyn ja JÄRjes-telen NII-tä rau-has-sa.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I try a new recipe and share it.",
+      "finnish": "Kokeilen uutta reseptiä, ja jaan sen ystävien kanssa.",
+      "transliteration": "KO-kei-len UUtta re-SEP-tiä, ja JAAN sen YS-tä-vien kans-sa.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I play cards when I want company.",
+      "finnish": "Pelailen korttia, kun haluan seuraa.",
+      "transliteration": "PE-lai-len KORT-tia, kun HALU-an SEu-raa.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I go for a slow ride after work.",
+      "finnish": "Ajan rauhassa töiden jälkeen, vain itselleni.",
+      "transliteration": "Ajan rau-has-sa TÖi-den jäl-keen, VAIN itsel-le-ni.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I sing along at home, no audience.",
+      "finnish": "Laulan kotona mukana, enkä välitä katseista.",
+      "transliteration": "Laa-lan KO-to-na mu-ka-na, en-kä VÄLITÄ KAT-seis-ta.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I clean one drawer, it feels great.",
+      "finnish": "Siivoan vain yhden laatikon, ja olo kevenee.",
+      "transliteration": "SII-voan VAIN yh-den LAa-ti-kon, ja O-lo KEVENEE.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I will be honest about my limits.",
+      "finnish": "Olen rehellinen omista rajoistani.",
+      "transliteration": "olen REHELLINEN OMISTA raJOISTAni",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I can admit I need time.",
+      "finnish": "Voin sanoa, että tarvitsen aikaa.",
+      "transliteration": "voin SAnoa, etta TARVITSEN aiKAA",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I will take the first step.",
+      "finnish": "Teen sen ensimmäisen askeleen nyt.",
+      "transliteration": "TEEn sen enSIMMÄI SEN asKEleen NYT",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I’ll hold my ground, calmly.",
+      "finnish": "Pidän puoleni rauhallisesti.",
+      "transliteration": "PIDÄn PUOLENI rauHALliSESTI",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I’ll say what I mean, clearly.",
+      "finnish": "Sanon sen, mitä tarkoitan, selkeästi.",
+      "transliteration": "SANOn sen, MITÄ tarKOitan, SELKEÄsti",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I’ll ask to slow down.",
+      "finnish": "Voidaanko hidastaa vähän, kiitos?",
+      "transliteration": "voiDAanko hiDASTAA VUOtta, KIItos",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I’ll show up, even if nervous.",
+      "finnish": "Käyn paikalle, vaikka jännittää.",
+      "transliteration": "KÄyn paiKALle, vaikKA JÄNNITÄÄ",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I save one spark for later",
+      "finnish": "Tallennan yhden kipinän myöhemmäksi,",
+      "transliteration": "TALlen naan YK si KI pin än MYY hem mäk si,",
+      "category": "Inspiration",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Try it messy, then try again",
+      "finnish": "Kokeilen sotkuisesti, ja jatkan siitä.",
+      "transliteration": "KO kei len SO tku i ses ti, ja JAT kan SI i tä.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "One bold draft, then refine kindly",
+      "finnish": "Teen rohkean luonnoksen, sitten hion sitä lempeästi.",
+      "transliteration": "TE en RO hke an LUON nok sen, SIT ten HI on si ta LEM peästi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I change my angle, not my goal",
+      "finnish": "Väännän suuntaa, mutta pidän tavoitteen.",
+      "transliteration": "VÄ än nän SUUN taa, MUT ta PI dän TA voi tteen.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I follow the feeling, step by step",
+      "finnish": "Kuljen sen tunteen perässä, askel kerrallaan.",
+      "transliteration": "KUL jen sen TUN teen PER ässä, AS kel kerrAL laan.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I ask, what would make this easier?",
+      "finnish": "Kysyn, mikä tekisi tästä helpompaa tänään.",
+      "transliteration": "KYS yn, MIK ä TE ki si TÄS tä HEL po m p a a TÄ nään.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I read one sentence, then respond",
+      "finnish": "Lu en yhden lauseen, ja vastaan heti.",
+      "transliteration": "LU en YK si la u se n, ja VAS taan HEti.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "My skin is breaking out fast",
+      "finnish": "Ihoni alkaa tulla nopeasti ihottumaa.",
+      "transliteration": "Ihoni alkaa TULLA nopeasti ihottumaa.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I have hives and itching",
+      "finnish": "Minulla on nokkosihottumaa ja se kutisee.",
+      "transliteration": "Minulla on NOKKOSIHOTTUMAA ja se KUTISEE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I swallowed water, now I cough",
+      "finnish": "Nielin vettä, ja nyt yskittää.",
+      "transliteration": "NIELIN vettä, ja nyt YSKITTÄÄ.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "My tongue feels too big",
+      "finnish": "Kieleni tuntuu turvonneen.",
+      "transliteration": "KIELENI tuntuu TURVONNEEN.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I feel confused and disoriented",
+      "finnish": "Olen sekava enkä oikein hahmota tilannetta.",
+      "transliteration": "OLEN SEKAVA enkä oikein HAHMOTA tilannetta.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I can t stop shaking from cold",
+      "finnish": "En pysty lopettamaan vapinaa, olen niin kylmä.",
+      "transliteration": "En PYSTY lopettamaan VA_PINAA, olen niin KYLMÄ.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "My fever is rising quickly",
+      "finnish": "Kuume nousee nopeasti.",
+      "transliteration": "KUUME nousee nopeasti.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I’m not holding it over you",
+      "finnish": "En pidä tätä sinua vastaan.",
+      "transliteration": "En PIDÄ tätä SInua VANNA.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Let’s reset, and keep talking",
+      "finnish": "Resetointi, ja jatketaan keskustelua rauhassa.",
+      "transliteration": "RESETointi, ja JATKETAAN keskustelua RAUHAssa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "You hurt me, and I choose healing",
+      "finnish": "Sinun tekosi satuttivat, mutta valitsen paranemisen.",
+      "transliteration": "SiNUN te-kosi SA-tut-ti-vat, mut-ta VA-LITsen pa-RAN-emisen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I’ll try not to replay it",
+      "finnish": "Yritän olla pyörittelemättä sitä mielessäni.",
+      "transliteration": "YRITän ol-la PYÖ-RITtelemättä SI- tä MIE-lessäni.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I hear you, and I’m staying grounded",
+      "finnish": "Kuulen sinua, ja pysyn nyt rauhallisena.",
+      "transliteration": "KUU-len si-nu-a, ja PYSyn NYT rauh-al-lise-na.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "We can rebuild trust, bit by bit",
+      "finnish": "Rakennetaan luottamus uudelleen, pala palalta.",
+      "transliteration": "RA-kennetaan LUOTTA-mus uu-delleen, pa-la pa-la-lta.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I’m letting kindness lead my next step",
+      "finnish": "Annan ystävällisyyden ohjata seuraavaa askelta.",
+      "transliteration": "AN-nan YSTÄVällisyyden OH-jata SEU-raavaa ASKEL-ta.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Do you have table service?",
+      "finnish": "Saako täällä pöytiin palvelua.",
+      "transliteration": "Saako tÄÄllÄ pÖytiin palvelua.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "How big is the side salad?",
+      "finnish": "Kuinka iso tämä lisäsalaatti on.",
+      "transliteration": "Kuinka iso tÄmÄ lisÄsalaatti on.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Could I get extra bread?",
+      "finnish": "Voinko saada lisää leipää, kiitos.",
+      "transliteration": "Voinko saada lisÄÄ leipÄÄ, kiitos.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Do you have unsweetened drinks?",
+      "finnish": "Onko teillä makeuttamatonta juomaa.",
+      "transliteration": "Onko teillÄ makeuttamatonta juomaa.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "I want it without dairy, please.",
+      "finnish": "Haluaisin tämän ilman maitotuotteita.",
+      "transliteration": "Haluaisin tÄmÄn ilman maitotuotteita.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "What are the soup options?",
+      "finnish": "Mitkä keitot ovat tänään tarjolla.",
+      "transliteration": "MitkÄ keitot ovat tÄÄnÄ tarjolla.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:14:37.514857"
+    },
+    {
+      "english": "Do you have a broth-based option?",
+      "finnish": "Onko tarjolla liemipohjaista ruokaa.",
+      "transliteration": "Onko tarjolla liemipohjaista ruokaa.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:14:37.514857"
     }
   ],
-  "last_updated": "2026-12-13T19:18:13.116199"
+  "last_updated": "2026-12-14T21:14:37.514857"
 }
