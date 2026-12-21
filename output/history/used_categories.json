@@ -1263,7 +1263,39 @@
     {
       "category": "Public Transportation",
       "date": "2026-12-20"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-21"
     }
   ],
-  "last_updated": "2026-12-20T10:16:54.651464"
+  "last_updated": "2026-12-21T12:02:06.913183"
 }
