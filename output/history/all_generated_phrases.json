@@ -24319,7 +24319,399 @@
       "transliteration": "HIDASTAMINEN on TURVALLISEMPAA vaikeissa KESKUSTELUISSA.",
       "category": "Wisdom",
       "generated_at": "2026-12-22T11:50:51.564347"
+    },
+    {
+      "english": "Hi, what brought you here today?",
+      "finnish": "Hei, mikä sinut toi tänne tänään?",
+      "transliteration": "Hei, MI-KÄ si-nut TOI tän-ne tän-ään?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Good to meet you, I’m Sami.",
+      "finnish": "Hyvä tavata, minä olen Sami.",
+      "transliteration": "HYVÄ ta-vat-a, mi-nä o-len SA-mi.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Shall we chat about your work?",
+      "finnish": "Voidaanko jutella sinun työstäsi?",
+      "transliteration": "VOI-daan-ko JU-tel-la si-nun TÖI-stä-si?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Where are you from originally?",
+      "finnish": "Mistä olet kotoisin?",
+      "transliteration": "MIS-tä o-let KO-toi-sin?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Do you prefer Finnish or English?",
+      "finnish": "Puhutaanko mieluummin suomea vai englantia?",
+      "transliteration": "PUHU-taan-ko mie-luummiN SU-o-mea vai ENG-lan-tia?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Thanks for taking the time today.",
+      "finnish": "Kiitos kun järjestit aikaa tänään.",
+      "transliteration": "KIi-tos kun JÄR-jes-tit ai-kaa TÄN-ään.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I’m enjoying meeting you so far.",
+      "finnish": "Minusta on mukavaa tutustua sinuun.",
+      "transliteration": "MI-nus-ta on mu-KAVAA tu-tus-tu-a SI-nu-un.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Keep your core calm and tall.",
+      "finnish": "Pidä keskivartalo rauhallisena ja pitkänä.",
+      "transliteration": "Pidä KESKIVARTALO rauhallisena ja PITKÄnä.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Exhale, then soften your knees.",
+      "finnish": "Puhalla ulos, ja pehmennä polvia.",
+      "transliteration": "Puhalla ULos, ja pehmennä POLvia.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Feel the floor, not your worry.",
+      "finnish": "Tunne lattia, älä huolta.",
+      "transliteration": "TUNNE LATtia, älä HUOLta.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Slow your steps on the stairs.",
+      "finnish": "Hidasta askelia portaissa.",
+      "transliteration": "HI-das-ta AS-ke-li-a POR-tais-sa.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Hold still, scan for safe footing.",
+      "finnish": "Seiso hetki paikallasi, tarkista jalansija.",
+      "transliteration": "Seiso HETki paikal-la-si, TARKis-ta JALanSIJA.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Let your gaze land on something.",
+      "finnish": "Laske katse johonkin pisteeseen ja pysy siinä.",
+      "transliteration": "LA-ske KATse JOhonkin PIS-tee-seen ja PYSY siinä.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Try a gentle hip shift, one inch.",
+      "finnish": "Kokeile pientä lantion siirtoa, pari senttiä.",
+      "transliteration": "KO-keile PIENTä LANtion SIirtoa, paari SENTtii.",
+      "category": "Balance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "How much does it cost in total?",
+      "finnish": "Paljonko se maksaa yhteensä, ihan kokonaan?",
+      "transliteration": "Paljonko se MAKSAa YHTEENSÄ, iHaN KOKOnaaN?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "What discounts are on right now?",
+      "finnish": "Mitä alennuksia on nyt voimassa?",
+      "transliteration": "Mitä ALENNUSsia on NYT VOIMASSA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Do you have size charts or specs?",
+      "finnish": "Onko saatavilla kokotaulukko tai mitat?",
+      "transliteration": "Onko SAATAVILLA KOkoTAULUkko tai MItaT?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Does this include any accessories?",
+      "finnish": "Sisältyykö tähän lisätarvikkeita?",
+      "transliteration": "SIIsältyykö TÄHän LISäTARvIKkeita?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Is this price per piece or set?",
+      "finnish": "Onko tämä hinta per kappale vai setti?",
+      "transliteration": "Onko TÄmä HINTa PER kAPPAle vai SETti?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Can I pay in cash too?",
+      "finnish": "Käykö maksu myös käteisellä?",
+      "transliteration": "KäyKKÖ makSU myös KÄteiselLä?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Do you offer gift cards here?",
+      "finnish": "Myyttekö täällä lahjakortteja?",
+      "transliteration": "MyyTTEkö täällä LAHjakORtTeja?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "What time is my boarding call?",
+      "finnish": "Mihin aikaan kuulutus alkaa, kiitos?",
+      "transliteration": "MihIn aikaN kuulUtuS alkaa, KIITOS?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Where is the check-in gate for this?",
+      "finnish": "Missä tämän lennon lähtöselvityksen tiskit ovat?",
+      "transliteration": "MIssä tÄmÄn lennon lÄhtöselvItyksen tiskit OVAt?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I lost my boarding pass, help!",
+      "finnish": "Minulla ei ole enää boarding passia, voitteko auttaa?",
+      "transliteration": "MINUlla ei ole enÄÄn BOARding passia, VOITteko AUttaa?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Can I store a suitcase here?",
+      "finnish": "Voinko jättää matkalaukunne säilytykseen?",
+      "transliteration": "VOinko jÄttää matkalaukunne sÄilytykseen?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Is there a pharmacy inside the airport?",
+      "finnish": "Onko lentokentällä apteekkia?",
+      "transliteration": "ONko lentokentÄllÄ apteekkia?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "finnish": "Mistä saan paikallisen SIM-kortin?",
+      "transliteration": "MISstä saan paikallisen SIM-kortin?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Do you have a quiet prayer room?",
+      "finnish": "Onko täällä rukoushuonetta?",
+      "transliteration": "ONko tÄÄllÄ rukoushuonetta?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I can handle being judged.",
+      "finnish": "Minä voin kestää, että minua arvioidaan.",
+      "transliteration": "Minä VOI NOSTAÄ käsittää, etä mi-nua ARVIOIDAAN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "My voice counts right now.",
+      "finnish": "Ääneni merkitsee juuri nyt.",
+      "transliteration": "ÄÄNENI MERkitsee JUURI NYT.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I set goals, not limits.",
+      "finnish": "Asetan tavoitteita, en rajoja.",
+      "transliteration": "ASEtan TAVOITteita, EN RAJOja.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I can say no, kindly.",
+      "finnish": "Voin sanoa ei, ystävällisesti.",
+      "transliteration": "VOin saNOA EI, YSTÄvälLISesti.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I recover fast from awkward moments.",
+      "finnish": "Puen nopeasti takaisin itsevarmuuden, kun menee köpelösti.",
+      "transliteration": "PUEN NOPEasti takaisIN ITSEvarmuuden, kun MEnee KÖpeLÖsti.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I don’t need perfect, just honest.",
+      "finnish": "En tarvitse täydellisyyttä, vain rehellisyyttä.",
+      "transliteration": "En TARvitse TÄYdellisyyttä, VAIN REHELLISyyttä.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I move forward even uncertain.",
+      "finnish": "Etenen eteenpäin, vaikka olisin epävarma.",
+      "transliteration": "Etenen EteenpÄIN, VAik-ka o-lisin EPIvarma.",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Thank you for making it feel easy.",
+      "finnish": "Kiitos, että teit siitä helppoa.",
+      "transliteration": "KIOs, etta teit siita HELPPOA",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I’m grateful for your honest, kind way.",
+      "finnish": "Olen kiitollinen rehellisestä ja ystävällisestä tavastasi.",
+      "transliteration": "Olen KIITOLLINEN REHELLISESTA ja YSTAVALLISESTA TAVASTASI",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Thanks for jumping in so quickly.",
+      "finnish": "Kiitos kun ehdit mukaan niin nopeasti.",
+      "transliteration": "KIITOKS kuin EHDIT MU KAAN niin NOPEASTI",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I appreciate how you handled that fast.",
+      "finnish": "Arvostan, miten hoidit sen nopeasti.",
+      "transliteration": "ARVOSTAN, miten HOIDIT sen NOPEASTI",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "That tiny check made a big difference.",
+      "finnish": "Se pieni kuulumisten kysely merkitsi paljon.",
+      "transliteration": "Se PIENI KUULUMISTEN KYSELY MERKITS I PALJON",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "Thanks for keeping me on track.",
+      "finnish": "Kiitos kun pidit minut kartalla.",
+      "transliteration": "KIITOKS kun PIDIT minut KARTALLA",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I’m thankful you shared your time with me.",
+      "finnish": "Olen kiitollinen, että käytit aikaasi kanssani.",
+      "transliteration": "Olen KIITOLLINEN, etta KAYTIT AIKASI kanssani",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I move anyway, one honest try.",
+      "finnish": "Siirryn silti, yksi rehellinen yritys.",
+      "transliteration": "Siirryn SILTI, yksi REHELLINEN yritYS.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "No shortcut, just steady reps.",
+      "finnish": "Ei oikoteitä, vain tasaisia toistoja.",
+      "transliteration": "Ei oIKOteITÄ, vain TAsaisia TOIstoja.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I do the next 10 minutes.",
+      "finnish": "Teen vain seuraavat kymmenen minuuttia.",
+      "transliteration": "Teen VAIN seuraAVAT KYMmenen MINUutTia.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I keep my hands busy.",
+      "finnish": "Pidän kädet hommissa.",
+      "transliteration": "PI-dän KÄDET HOMmissa.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I return after distractions, calmly.",
+      "finnish": "Palaan häiriöiden jälkeen, rauhassa.",
+      "transliteration": "Palaan HÄiRIEÖiden JÄlkeen, rauHASSa.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I practice even when it feels pointless.",
+      "finnish": "Harjoittelen, vaikka se tuntuu turhalta.",
+      "transliteration": "HARjoittelEN, vaikka se TUNTUU TURHalta.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I tighten the plan, then start.",
+      "finnish": "Kiristän suunnitelmaa, ja aloitan.",
+      "transliteration": "KIristän SUUNniTELmaa, ja ALOitan.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I trust my body to lead.",
+      "finnish": "Luotan siihen, että kehoni ohjaa.",
+      "transliteration": "LUOTAN siihen, että keHONI OHJAA.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I make room for effort.",
+      "finnish": "Teen tilaa ponnistelulle.",
+      "transliteration": "TEEN TIlaa PONNISTELULLE.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I stay kind, even under strain.",
+      "finnish": "Pysyn lempeänäkin, vaikka painetta olisi.",
+      "transliteration": "PYSYN LEMPENÄKIN, vaikka PAINETTA olisi.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I speak honestly, not harshly.",
+      "finnish": "Puhun rehellisesti, enkä hyökkää.",
+      "transliteration": "PUHUN REHELlisesti, enKÄ HYÖKÄÄ.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I choose action over spiraling.",
+      "finnish": "Valitsen tekemisen, enkä pyöri ajatuksissa.",
+      "transliteration": "VALITSEN TEKEMIsen, enkä PYÖRI aJA TUksisSA.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I breathe out, then reset.",
+      "finnish": "Hengitän ulos ja nollaan tilanteen.",
+      "transliteration": "HENGiTÄN ULOS JA NOLLAAN TIlanNEen.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I don’t shrink when I’m challenged.",
+      "finnish": "En pienenny, vaikka minua haastetaan.",
+      "transliteration": "EN PIEnenny, vaikka miNUA HAASteTaan.",
+      "category": "Strength",
+      "generated_at": "2026-12-23T13:03:33.011565"
     }
   ],
-  "last_updated": "2026-12-22T11:50:51.564347"
+  "last_updated": "2026-12-23T13:03:33.011565"
 }
