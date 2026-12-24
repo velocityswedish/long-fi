@@ -24711,7 +24711,399 @@
       "transliteration": "EN PIEnenny, vaikka miNUA HAASteTaan.",
       "category": "Strength",
       "generated_at": "2026-12-23T13:03:33.011565"
+    },
+    {
+      "english": "I can feel gratitude turning into joy.",
+      "finnish": "Tunnen kiitollisuuden muuttuvan iloksi.",
+      "transliteration": "TunNEN kiiTOLLI suuDEN MUUTTUvan ILoksi.",
+      "category": "Joy",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "My heart is singing right now.",
+      "finnish": "Sydämeni laulaa juuri nyt.",
+      "transliteration": "SydäMENI LAUlaa JUuri NYT.",
+      "category": "Joy",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "That laugh finally reached me.",
+      "finnish": "Se nauru osui vihdoin minuun.",
+      "transliteration": "Se NAURU OSUI VIHdoin MIHn.",
+      "category": "Joy",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I’m smiling from the inside out.",
+      "finnish": "Hymyilen sisältä asti ulos.",
+      "transliteration": "HYMyilen SISälTÄ AS ti ULOS.",
+      "category": "Joy",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Today’s joy feels steady, not forced.",
+      "finnish": "Tämän päivän ilo tuntuu tasaiselta, ei pakotetulta.",
+      "transliteration": "TÄmÄn PÄiVÄn IL o tuntuu TA saI selta, ei paKO teTULta.",
+      "category": "Joy",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Even small wins sparkle on me.",
+      "finnish": "Pienetkin voitot kipinöivät minussa.",
+      "transliteration": "PIenetKIN VOITOT KI piNöivÄt MINUssa.",
+      "category": "Joy",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I’m proud of myself, and it shows.",
+      "finnish": "Olen ylpeä itsestäni, ja se näkyy.",
+      "transliteration": "Olen YLPEÄ itSESTÄni, ja se NÄKyy.",
+      "category": "Joy",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I like how you text back fast.",
+      "finnish": "Tykkään siitä, että vastaat viesteihin nopeasti.",
+      "transliteration": "Tykkään siit ä, etta VAS taat VIES tei hin NO pe asti.",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "When I fall, you don’t judge.",
+      "finnish": "Kun kaadun, et syyllistä minua.",
+      "transliteration": "Kun KAA dun, et SYyl listä MIN ua.",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Let’s talk now, no pressure.",
+      "finnish": "Puhutaan nyt, ei paineita.",
+      "transliteration": "Puhutaan NYT, ei PA ei ta.",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Your friendship feels steady and kind.",
+      "finnish": "Ystävyytesi tuntuu tasaiselta ja lempeältä.",
+      "transliteration": "Ystä vyy te si tun tuu TAI sai sel ta ja LEM pe äl tä.",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I’m glad you remember the little things.",
+      "finnish": "Olen iloinen, että muistat pienetkin jutut.",
+      "transliteration": "Olen ILOi nen, etta MUistat PIe net kin JU tut.",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "You make space for my feelings.",
+      "finnish": "Sinä annat tilaa tunteilleni.",
+      "transliteration": "Si nä AN nat TI laa TUN teil le ni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Want to grab coffee, just us?",
+      "finnish": "Haluatko kahville, ihan vain kahdestaan?",
+      "transliteration": "HA luatko KAH vil le, ihan VAIN kah des taan?",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Do you have a warm-up area?",
+      "finnish": "Onko teillä lämmitttelyalue?",
+      "transliteration": "Onko teillä lämmittelyALUE?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Which classes are good for beginners?",
+      "finnish": "Mitkä tunnit sopivat parhaiten aloittelijoille?",
+      "transliteration": "Mitkä TUNNIT sopivat PARHAITEN aloittelijoille?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "How do I use the rowing machine?",
+      "finnish": "Miten soutulaitetta käytetään?",
+      "transliteration": "MITEN soutulaitetta KÄYTETÄÄN?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Can you teach me proper squat depth?",
+      "finnish": "Voitko opettaa minulle kyykkyjen oikean syvyyden?",
+      "transliteration": "Voitko OPETtaa minulle KYYKKyjen OIKEAN SYVYYDEN?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "My wrist hurts, what should I change?",
+      "finnish": "Ranne sattuu, mitä minun kannattaa muuttaa?",
+      "transliteration": "RANNE sattuu, mitä minun KANNATTAA MUUTTAA?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Is it safe to stretch after lifting?",
+      "finnish": "Onko venyttely nostelun jälkeen turvallista?",
+      "transliteration": "Onko VENyttely NOSTE lun jälKeen turvallista?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "What does RPE mean on the tracker?",
+      "finnish": "Mitä RPE tarkoittaa treeniseurannassa?",
+      "transliteration": "Mitä RPE TARkoittaa treeniseurannassa?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Can we talk off the record?",
+      "finnish": "Voidaanko keskustella kahden kesken?",
+      "transliteration": "Voidaanko kesKUSteLla KAHden kesken?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I’m late, traffic was awful.",
+      "finnish": "Olen myöhässä, liikenne oli ihan kauheaa.",
+      "transliteration": "Olen MYÖhässä, liiKENne oli iHAn KAUheaa.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Do I need to clock in?",
+      "finnish": "Pitääkö minun kirjautua työaikaan?",
+      "transliteration": "PITääkö miNun KIRjautua TYOaiKaan?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I’ll join, audio first, then video.",
+      "finnish": "Liityn mukaan, ensin ääni, sitten video.",
+      "transliteration": "LiiTYn muKAn, ENsin ÄÄni, SITten vidEO.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Which badge do I use today?",
+      "finnish": "Mitä kulkulätkää käytän tänään?",
+      "transliteration": "Mitä kulkuLÄTKÄÄ käytÄn tänään?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Can you approve my hours?",
+      "finnish": "Voisitko hyväksyä työtuntini?",
+      "transliteration": "VOisitko HYVäksyä TYötunTIni?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I lost my desk key, sorry.",
+      "finnish": "Kadotin työpisteeni avaimen, sori.",
+      "transliteration": "KAdoTin työPIStein aiVaiMen, sori.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Whose turn is it to light candles?",
+      "finnish": "Kenen vuoro on sytyttää kynttilät?",
+      "transliteration": "Kenen VUORO on SYTYttää KYNTtilät?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Let s play a quick board game break.",
+      "finnish": "Pelataanpa pikku lautapeli, hetki vaan.",
+      "transliteration": "PELaaNpa PIKku lautaPELI, HETki vaan.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I love your decorations, they feel cozy.",
+      "finnish": "Ihanat koristukset, nämä tuntuu tosi kotoisilta.",
+      "transliteration": "IHAnaT KORIStukset, NAA toNSU tosi KOToiSILta.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Can we do a dance request tonight?",
+      "finnish": "Tehdäänkö tänään tanssitoiveita, mitä haluat?",
+      "transliteration": "TEhDÄänkö TÄÄnään TANssiTOIveita, MITÄ haluat?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Save me a seat near the snacks.",
+      "finnish": "Pidä minulle paikka lähelle naposteltavia.",
+      "transliteration": "PIDÄ MINulle PAIkka LÄHelle napaOSTeltaVIA.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I brought a big bowl of fruit.",
+      "finnish": "Toin ison kulhon hedelmiä, auttakaa itseänne.",
+      "transliteration": "TOin ISON kulhon HELdelmia, AUTtakaa ITEänne.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "First, let s toast to surviving the week.",
+      "finnish": "Ensin kippis, selvittiin tästä viikosta.",
+      "transliteration": "ENsin KIPpis, SELvitttiin tästä VIIKosta.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "That’s shady, what’s the deal?",
+      "finnish": "Tuo kuulostaa oudolta, mikä juttu siinä on",
+      "transliteration": "Tuo KUULOSTAA OU-dolta, miKÄ JUTtu siinä on",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I can’t believe you said that",
+      "finnish": "En mä usko, että sä sanoit tuon",
+      "transliteration": "En mä USKO, etä sä SAnoit tuon",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I’m starving, let’s grab food",
+      "finnish": "Mä olen ihan nälissä, mennään syömään",
+      "transliteration": "Mä oLEN iHAn NÄlissä, MENnään SYÖmään",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Hold on, I forgot something",
+      "finnish": "Hetkinen, mä unohdin jotain",
+      "transliteration": "HETkiNEN, mä uNOHdin JOTain",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "You’re overreacting, it’s fine",
+      "finnish": "Sä ylireagoit, kyllä tää tästä",
+      "transliteration": "Sä yLiREAgoit, Kyllä tää tuOSsta",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Don’t ghost me, just reply",
+      "finnish": "Älä kato mua, vastaa edes",
+      "transliteration": "Älä KAto mua, VAStaa edes",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Where are we meeting, exactly?",
+      "finnish": "Minne me tavataan, ihan tarkalleen",
+      "transliteration": "MINne me TAvaan, iHAn TARkalleen",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I want to hear you laugh again",
+      "finnish": "Haluaisin kuulla sinua nauravan taas",
+      "transliteration": "Haluaisin kuulla sinua NAURAVAN taas",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Where should we go for coffee?",
+      "finnish": "Mihin mennään kahville?",
+      "transliteration": "Mihin mennään KAHVILLE?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Do you like slow Sunday walks?",
+      "finnish": "Tykkäätkö hitaista sunnuntai- kävelyistä?",
+      "transliteration": "Tykkäätkö HITAISTA sunnuntai-KÄVELYISTÄ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Let’s trade favorite songs, tonight",
+      "finnish": "Vaihdetaan tänään lempikappaleita",
+      "transliteration": "Vaihdetaan TÄNÄÄN lempikappaleita",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "You make my day better, seriously",
+      "finnish": "Parannat mun päivää, ihan oikeasti",
+      "transliteration": "Parannat mun PÄIVÄÄ, ihan OIKEASTI",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Can I take you out this weekend?",
+      "finnish": "Saanko viedä sinut ulos tänä viikonloppuna?",
+      "transliteration": "Saanko viedä sinut ULOS tänä VIIKONLOPPUNA?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "Tell me, what turns you on?",
+      "finnish": "Mikä sinut sytyttää?",
+      "transliteration": "Mikä sinut SYTYTTÄÄ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I notice, then I relax.",
+      "finnish": "Huomaan, ja rentoudun.",
+      "transliteration": "HUOMAAN, JA RENTOUdun.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I’m safe in this moment.",
+      "finnish": "Olen turvassa tässä hetkessä.",
+      "transliteration": "Olen TURVASSA TÄSSÄ HETKESSÄ.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "My mind can rest, too.",
+      "finnish": "Minun ajatukseni saavat levätä myös.",
+      "transliteration": "MIEn AJATUKSENI SAAVAT LEVÄTÄ MYÖS.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I let go of the argument.",
+      "finnish": "Päästän irti riidasta.",
+      "transliteration": "PÄÄSTÄn IRTI RIDASTA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I soften my breath, slowly.",
+      "finnish": "Peitän hengitystäni hellästi, hitaasti.",
+      "transliteration": "PEITÄn HENGITYSTÄNI HELLÄSTI, HITAAsti.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I choose ease over effort.",
+      "finnish": "Valitsen keveyden yrittämisen sijaan.",
+      "transliteration": "VALITSEN KEVEYDEN YRITTÄMISEN SIJAAN.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:45:32.130039"
+    },
+    {
+      "english": "I don’t have to win.",
+      "finnish": "Minun ei tarvitse voittaa.",
+      "transliteration": "MINUN EI TARVITSE VOITTAA.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:45:32.130039"
     }
   ],
-  "last_updated": "2026-12-23T13:03:33.011565"
+  "last_updated": "2026-12-24T11:45:32.130039"
 }
