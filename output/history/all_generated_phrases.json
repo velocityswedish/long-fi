@@ -26279,7 +26279,399 @@
       "transliteration": "MAKSOIN KÄTEISELLÄ, SAA N KUITTINI UUD ELL EEN?",
       "category": "Banking & Money",
       "generated_at": "2026-12-27T11:18:23.165588"
+    },
+    {
+      "english": "I’m with you, and still cautious.",
+      "finnish": "Olen samaa mieltä, mutta olen silti varovainen.",
+      "transliteration": "Olen samaa MIELTA, mutta olen SILTI Varoivainen.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "True, but let’s not jump ahead.",
+      "finnish": "On totta, mutta ei hypätä liian pitkälle.",
+      "transliteration": "On TOTTA, mutta ei HYPATA liian PITKALLE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I partly agree, especially with the goal.",
+      "finnish": "Osittain olen samaa mieltä, erityisesti tavoitteesta.",
+      "transliteration": "OSITTAIN olen samaa MIELTA, erityisesti TAvoitteesta.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I agree on the principle, not the plan.",
+      "finnish": "Samaa mieltä periaatteesta, mutta ei toteutuksesta.",
+      "transliteration": "SAMAa mIELTA periaatteesta, mutta ei toteutuksesta.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "That might work, but not for us.",
+      "finnish": "Se voi toimia, mutta ei meillä.",
+      "transliteration": "Se VOI TOIMIA, mutta ei MEILLA.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I can follow you, but I doubt it.",
+      "finnish": "Pystyn seuraamaan sinua, mutta epäilen sitä.",
+      "transliteration": "PYSTYN seuRAAmAAN sinua, mutta EPEilen SITA.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I don’t fully buy that argument.",
+      "finnish": "En ihan täysin osta tuota perustelua.",
+      "transliteration": "En ihan TAYsin OSTA tuota PERUSTELUA.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I start my day with purpose",
+      "finnish": "Aloitan päivän tarkoituksella,",
+      "transliteration": "ALOitan pÄIVÄn TARKoituksella,",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I let compliments land on me",
+      "finnish": "Päästän kehuista hyvän olon sisään,",
+      "transliteration": "PÄÄstÄn KEHUista HYVÄn OLoN SISÄÄn,",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I celebrate progress, not perfection",
+      "finnish": "Juhlin edistymistä, en täydellisyyttä,",
+      "transliteration": "JUHlin EDIS tymistÄ, EN tÄYDellisyyttÄ,",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I take a break before I snap",
+      "finnish": "Pidän tauon ennen kuin ärsyynnyn,",
+      "transliteration": "PIDÄn TAUon ENnen kuin ÄRSYynnyN,",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I share a laugh without explaining",
+      "finnish": "Jaan naurun, enkä selittele,",
+      "transliteration": "JAan NAURUN, ENkÄ selITtele,",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I write one small win tonight",
+      "finnish": "Kirjoitan yhden pienen voiton illalla,",
+      "transliteration": "KIRjoitan YHden PIenen VOiton ILLalla,",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I notice kindness in other people",
+      "finnish": "Huomaan toisten ihmisten ystävällisyyden,",
+      "transliteration": "HUomaan TOIS ten ihMIS ten YSTÄvÄllisyYDen,",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "My medication makes me dizzy",
+      "finnish": "Lääkkeeni tekee minut huimaamaksi",
+      "transliteration": "Laakkeeni tekee minut HUI maa maksi",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Can you renew this prescription?",
+      "finnish": "Voitteko uusia tämän reseptin",
+      "transliteration": "Voitteko UU sia taaman RE SE ptin",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Do you have this in stock?",
+      "finnish": "Onko tätä varastossa",
+      "transliteration": "Onko taata VARA stossa",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Is there a pharmacist advice right now?",
+      "finnish": "Saanko heti apteekista neuvon",
+      "transliteration": "Saan ko heti AP tee kista NEu von",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I have a bad cough, what now?",
+      "finnish": "Minulla on kova yskä, mitä teen",
+      "transliteration": "Minulla on KO va YSKA, mi taa teen",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Can you check my inhaler technique?",
+      "finnish": "Voitteko katsoa inhalaattorin käytön",
+      "transliteration": "Voitteko katsoa in HAA laa ttorin KÄY tön",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I feel feverish, do I need care?",
+      "finnish": "Olen kuumeinen, tarviinko tutkimuksen",
+      "transliteration": "Olen KU u mei nen, TAR viin ko TUT kimuksen",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I finish one small promise now.",
+      "finnish": "Teen yhden pienen lupauksen loppuun nyt.",
+      "transliteration": "Teen yhden pienen lupauksen LOPPUUN nyt.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I write the goal on paper.",
+      "finnish": "Kirjoitan tavoitteen paperille, selkeästi.",
+      "transliteration": "Kirjoitan TAVOITTEEN paperille, SELKEASTI.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I ask for one kind opinion.",
+      "finnish": "Kysyn yhdeltä ihmiseltä yhden ystävällisen mielipiteen.",
+      "transliteration": "Kysyn YHDELTÄ ihmiseltä YHDEN YSTÄVÄLLISEN mielipiteen.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I turn on focus, then start.",
+      "finnish": "Laitan keskittymisen päälle, sitten aloitan.",
+      "transliteration": "Laitan KESKITTYMISE N päälle, SITTEN aloitan.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I schedule rest like an appointment.",
+      "finnish": "Aikataulutan levon kuin tapaamisen, rauhassa.",
+      "transliteration": "AIKATAULUTAN levon KUIN tapaamisen, rauhassa.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I replace worry with one concrete action.",
+      "finnish": "Vaihdan huolen yhteen konkreettiseen tekoon.",
+      "transliteration": "VaihDA N huolen yhteen KONKREETTISEEN tekoon.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I practice one brave conversation today.",
+      "finnish": "Harjoittelen tänään yhden rohkean keskustelun.",
+      "transliteration": "HARJOITTELEN tänään yhden ROHKEAN keskustelun.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Are you driving right now, by any chance?",
+      "finnish": "Oletko ajamassa juuri nyt, mitenkään?",
+      "transliteration": "Oletko AAJAMASSA juuri NYT, mitenkään?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Text me when you arrive, please.",
+      "finnish": "Laita viestiä, kun tulet perille, kiitos.",
+      "transliteration": "LAITA VIES TIÄ kun TU T perille, KII TOS",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Could you confirm the time by text?",
+      "finnish": "Vahvista aika viestillä, kiitos.",
+      "transliteration": "VAH VISTA AIKA VIES TI LÄ, KII TOS",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I just sent a message, check it.",
+      "finnish": "Lähetin äsken viestin, katso se.",
+      "transliteration": "LÄHETIN ÄSKEN VIES TIN, KATSO SE",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Do you prefer WhatsApp or SMS?",
+      "finnish": "Kumpi sopii paremmin, WhatsApp vai tekstiviesti?",
+      "transliteration": "KUMPI SOPII pa paremmin, WhatsApp vai Teks TI VIES TI?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I need this contact today, please.",
+      "finnish": "Tarvitsen tämän yhteyden tänään, kiitos.",
+      "transliteration": "TAR VITSEN TÄ MÄN YH TEYDEN TÄNÄÄN, KII TOS",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Please, answer when you see this.",
+      "finnish": "Vastaa, kun näet tämän, kiitos.",
+      "transliteration": "VASTAA kun NÄET TÄMÄN, KII TOS",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I can wait, no doom thoughts",
+      "finnish": "Voin odottaa, ilman tuomi ajatuksia.",
+      "transliteration": "VOIN odottaa, ILMAN tuomi-ajATUKSIA.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I let the reply come when it can",
+      "finnish": "Annan vastauksen tulla silloin kun se ehtii.",
+      "transliteration": "ANNAN VAStauksen TULla SILLOIN kun se EHTII.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I pause my feelings, not my life",
+      "finnish": "Pysäytän tunteet, en elämää.",
+      "transliteration": "PYSÄYTÄn TUOTEET, EN ELÄMÄÄ.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Slow now is still progress",
+      "finnish": "Hidas nytkin on edistystä.",
+      "transliteration": "HIDAS nytkin ON EDISTYSTÄ.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I don’t chase fast answers",
+      "finnish": "En jahtaa nopeita vastauksia.",
+      "transliteration": "EN jaHAA NOPEita VASTAUKSIA.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I can rest in the waiting",
+      "finnish": "Voin levätä odottaessa.",
+      "transliteration": "VOIN LEVÄTÄ odottaessa.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I’ll handle it later, calmly",
+      "finnish": "Hoiti se myöhemmin, rauhassa.",
+      "transliteration": "HOIDI se myöHEMMIN, RAUHASSA.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Is this the right street?",
+      "finnish": "Olenko oikealla kadulla?",
+      "transliteration": "OLenko Oikealla KADULLA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Where is the nearest ATM?",
+      "finnish": "Missä on lähin automaatti?",
+      "transliteration": "MISSä on LÄHIN auTOMaaTTI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "What bus goes near here?",
+      "finnish": "Mikä bussi pysähtyy aivan lähellä?",
+      "transliteration": "MIKÄ BUSSi pySÄHTYY aiVAN lähELLä?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Can I take a shortcut?",
+      "finnish": "Onko täällä oikoreitti?",
+      "transliteration": "ONko TÄÄLLä oiKOreitti?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "How do I get across downtown?",
+      "finnish": "Miten pääsen keskustan yli?",
+      "transliteration": "MIten PÄÄsen KESkus tan YLI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Which way is the marina?",
+      "finnish": "Mihin suuntaan on satama-alue?",
+      "transliteration": "MIHin SUUNtaan on SAtaMA-ALUe?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Is there a scenic route?",
+      "finnish": "Onko tarjolla maisemareitti?",
+      "transliteration": "ONko TARjolla MAISemaREITTi?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I decide what matters, then do it.",
+      "finnish": "Päätän, mikä merkitsee, ja toimin sitten.",
+      "transliteration": "PÄÄTÄn, mikä MERKITSEE, ja TOIMIN sitten.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "My purpose is my steady compass.",
+      "finnish": "Tarkoitukseni on vankka kompassini.",
+      "transliteration": "TARKOITUKSENi on VANKKA KOMPASSINI.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "Today I choose one meaningful commitment.",
+      "finnish": "Tänään teen yhden merkityksellisen sitoumuksen.",
+      "transliteration": "TÄNÄÄn teen YHDEN MERKITYKSELLISEN sitoumuksen.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I make room for what I value.",
+      "finnish": "Teen tilaa sille, mitä arvostan.",
+      "transliteration": "TEEn TILAA sille, mitä ARVOSTAN.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I turn stress into focused intention.",
+      "finnish": "Muutan stressin keskittyneeksi aikomukseksi.",
+      "transliteration": "MUUTAN STRESSIN keskittyneeksi AIKOMUKSEKSI.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "My purpose shows up in small choices.",
+      "finnish": "Tarkoitus näkyy pienissä valinnoissa.",
+      "transliteration": "TARKOITUS NÄKYY pienissä VALINNOISSA.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T13:28:00.197625"
+    },
+    {
+      "english": "I slow down to act with meaning.",
+      "finnish": "Hidastan, jotta toimisin merkityksellä.",
+      "transliteration": "HIDASTAN, jotta TOIMISIN MERKITYKSELLÄ.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T13:28:00.197625"
     }
   ],
-  "last_updated": "2026-12-27T11:18:23.165588"
+  "last_updated": "2026-12-28T13:28:00.197625"
 }
