@@ -1615,7 +1615,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Success",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Courage",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T12:32:30.167132"
+  "last_updated": "2027-01-01T12:59:34.014929"
 }
