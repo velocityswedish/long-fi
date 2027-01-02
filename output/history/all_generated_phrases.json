@@ -28239,7 +28239,399 @@
       "transliteration": "Olen YLPEÄ, mut­ta saMAlla VÄHÄn ARka.",
       "category": "Feelings & Emotions",
       "generated_at": "2027-01-01T12:59:34.000624"
+    },
+    {
+      "english": "Can I see today’s menu, please?",
+      "finnish": "Voinko nähdä tämän päivän ruokalistan, kiitos?",
+      "transliteration": "Voinko NAHDÄ tämän PÄIVÄn RUOKALISTAN, KIITOS?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "What’s your most popular drink?",
+      "finnish": "Mikä on teidän suosituin juoma?",
+      "transliteration": "MIKÄ on teidän SUOSITUIN JUOMA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Is there a vegetarian pasta here?",
+      "finnish": "Onko täällä kasvispastaa?",
+      "transliteration": "ONko TÄÄLLÄ KASVIPASTAA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Could we get separate bills?",
+      "finnish": "Saammeko erilliset laskut?",
+      "transliteration": "SAAMmeko ERILLiset LASKUT?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Can I use a card here?",
+      "finnish": "Saanko maksaa kortilla täällä?",
+      "transliteration": "SAANKo MAKSAA KORTILLA TÄÄLLÄ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Is this served hot or cold?",
+      "finnish": "Tarjoillaanko tämä lämpimänä vai kylmänä?",
+      "transliteration": "TARJOILLAANKO TÄMÄ LÄMPIMÄNÄ VAI KYLMÄNÄ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Do you have a quiet corner?",
+      "finnish": "Saanko pöydän, jossa on rauhallista?",
+      "transliteration": "SAANKo PÖYDÄN, JOSSA on RAUHALLISTA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I join a weekly board game night",
+      "finnish": "Osallistun viikoittaisiin lautapelililtoihin.",
+      "transliteration": "Osallistun VIIKOITTAISIIN lautapelilILTOIHIN.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I keep a small herb garden",
+      "finnish": "Pidän pientä yrttitarhaa kotona.",
+      "transliteration": "PIDÄn pientä YRTTI tarhaa KOTona.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I volunteer at a food pantry",
+      "finnish": "Teen vapaaehtoistyötä ruokajakelussa.",
+      "transliteration": "Teen vaPAEHTOtyota RUOKAjakelussa.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I swim slowly, just to reset",
+      "finnish": "Uin rauhassa, pelkkään nollaukseen.",
+      "transliteration": "UIN rauhassa, pelkkään nOLLAUKSEEN.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I try crossword clues in Finnish",
+      "finnish": "Kokeilen ristisanatehtävän vihjeitä suomeksi.",
+      "transliteration": "KOKeilen RISTISANA tehtävän VIHJEITÄ SUOMekSI.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I watch documentaries, no multitasking",
+      "finnish": "Katson dokumentteja, ilman kännykän vilkaisua.",
+      "transliteration": "KATson DOKUmentteja, ILMan KÄNYkän vilKAI suA.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I bake bread and smell the joy",
+      "finnish": "Leivon leipää, ja haistan taian.",
+      "transliteration": "LEivon LEiPAA, ja HAAistan TAIan.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I m locking up, all good?",
+      "finnish": "Lukitsen oven, onko kaikki hyvin?",
+      "transliteration": "lukitsen OVEn, onko KAIKKI hyVIN",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Where are the bedtime books?",
+      "finnish": "Missä ne iltasatu kirjat ovat?",
+      "transliteration": "MISSÄ ne ILTA-satu kirjat Ovat",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "We need more toilet paper.",
+      "finnish": "Tarvitsemme lisää vessapaperia.",
+      "transliteration": "tarVITSEMme LIÄÄ vässAPERIa",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Please put the laundry in the basket.",
+      "finnish": "Laita pyykit koriin, kiitos.",
+      "transliteration": "Laita PYykit KOriin, KiiTOKS",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Did you lock the balcony door?",
+      "finnish": "Lukitsitko parvekkeen oven?",
+      "transliteration": "lukitsitko parVEKkeen OVen",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I ll make tea for everyone.",
+      "finnish": "Teen teetä kaikille.",
+      "transliteration": "TEEn TEetä KAIKille",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Let s eat in the kitchen.",
+      "finnish": "Syödään keittiössä.",
+      "transliteration": "SYöDÄÄN KEitTIÖssä",
+      "category": "Family & Home",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I take time to smile, softly",
+      "finnish": "Annän itselleni luvan hymyillä, rauhassa",
+      "transliteration": "ANNAN itselleni luvan HYMYILLÄ, rauhassa",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I start with gratitude, right now",
+      "finnish": "Aloitan kiitollisuudesta, heti nyt",
+      "transliteration": "ALOITAN KIITOLLISUUDESTA, heti nyt",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I let silence recharge me",
+      "finnish": "Pysähdyn hetkeksi, ja hiljaisuus lataa",
+      "transliteration": "PYSÄHDYN hetkeksi, ja HILJAISUUS lataa",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I speak kindly, even when tired",
+      "finnish": "Puhun itselleni lempeästi, vaikka olen väsynyt",
+      "transliteration": "PUHUN itselleni LEMPESÄSTI, vaikka olen VÄSYNYT",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I notice my breath without judging",
+      "finnish": "Huomaan hengitykseni, enkä arvostele",
+      "transliteration": "HUOMAAN HENGITYKSEnI, enkä ARVOSTELE",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I tidy one surface, then stop",
+      "finnish": "Siistin vain yhden tason, sitten lopetan",
+      "transliteration": "SIISTIN vain yhden TASON, sitten LOPETAN",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I drink something warm, slowly",
+      "finnish": "Juo n lämpimästi, rauhallisesti",
+      "transliteration": "JUON lämpimän, rauhallisesti",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I can send times by text.",
+      "finnish": "Voin lähettää ajat tekstiviestillä.",
+      "transliteration": "Voin LAHETTAA ajat TEKSTIVIESTILLÄ.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Let’s compare our calendars first.",
+      "finnish": "Verrataan ensin kalentereitamme.",
+      "transliteration": "VERrataan enSIN kaLENteereitamme.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "What’s your preferred route, exactly?",
+      "finnish": "Mikä on mielestäsi paras reitti?",
+      "transliteration": "MIKÄ on mieLESTÄsi PARAS REITTI?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I suggest we arrive a bit early.",
+      "finnish": "Ehdotan, että tullaan vähän aikaisemmin.",
+      "transliteration": "EHdoTan, etTA tullaan VAHEN aiKAisemmin.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Should we plan around your work hours?",
+      "finnish": "Suunnitellaanko tämä sinun työaikojen mukaan?",
+      "transliteration": "SUUNniTELLAANKO tämä SIUNnin TYOAIKOJEN muKAn?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Let’s check opening hours together.",
+      "finnish": "Katsotaan aukioloajat yhdessä.",
+      "transliteration": "KATsoTaan auKIoLOajat YHdesSÄ.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Do you want a short or full day?",
+      "finnish": "Haluatko lyhyen vai koko päivän?",
+      "transliteration": "haLUATko LYHYen vai KOko päiVÄN?",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "How can I add a beneficiary?",
+      "finnish": "Miten lisään edunsaajan?",
+      "transliteration": "MITEN lisaan EDUNSAJAN?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Can I schedule a transfer for later?",
+      "finnish": "Voinko ajoittaa siirron myöhempään aikaan?",
+      "transliteration": "VOINKO AJOTTAA siirron MYOHEMPAAN AIKAAN?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Where do I find my account balance?",
+      "finnish": "Mistä näen tilin saldon?",
+      "transliteration": "MISTA NAE N tilin SALDON?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Why is my card payment reversed?",
+      "finnish": "Miksi korttimaksu on peruutettu?",
+      "transliteration": "MIKSI KORTTIMAKSU on PERUUTETTU?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Can you raise my overdraft limit?",
+      "finnish": "Voiko tililuoton rajaa nostaa?",
+      "transliteration": "VOIKO TILILUOTON RAJAA NOSTAA?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I want to set up mobile banking.",
+      "finnish": "Haluaisin ottaa käyttöön mobiilipankin.",
+      "transliteration": "HALUAISIN ottaa KAYTTOON MOBIILIPANKIN.",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "My online login says blocked, help.",
+      "finnish": "Kirjautuminen estetty, voitko auttaa?",
+      "transliteration": "KIRJAUTUMINEN ESTETTY, VOITKO A UT TAA?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "What vegan desserts do you have?",
+      "finnish": "Mitä vegaanisia jälkiruokia teillä on?",
+      "transliteration": "MiTA vegaani si JA KRii oki a teillA on?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Is your croissant available today?",
+      "finnish": "Onko croissantteja saatavilla tänään?",
+      "transliteration": "Onko kruASantTeja saata viilA TÄnÄÄn?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Can I get a decaf coffee?",
+      "finnish": "Voinko saada kofeiinitonta kahvia?",
+      "transliteration": "VoiNko saA DA kofeiinittoMTA KAHvia?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Do you have lactose-free milk?",
+      "finnish": "Onko teillä laktoositonta maitoa?",
+      "transliteration": "Onko teillA lakTOOSITonta MAi toa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Can I see today’s cake selection?",
+      "finnish": "Saanko nähdä tämän päivän kakkuihinne?",
+      "transliteration": "SAANko NÄhDÄ tÄmÄn PÄi vÄn kakkuihinne?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "Do you have cinnamon-free options?",
+      "finnish": "Onko tarjolla vaihtoehtoja ilman kanelia?",
+      "transliteration": "Onko tar JoLLA vaih TOEhtoa ilMAN KA neli a?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "What’s your freshest bread right now?",
+      "finnish": "Mikä leipä on juuri nyt tuoretta?",
+      "transliteration": "MIHkä LEi pÄ on JUURI nyt TUO retta?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I stretch for one song",
+      "finnish": "Venytän yhden biisin verran.",
+      "transliteration": "VEN-ytän YH-den BIIS-in verran.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I refill my water bottle",
+      "finnish": "Täytän vesipulloni heti.",
+      "transliteration": "TÄY-tän VE-si-pul-lo-ni HET-i.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I take vitamin with breakfast",
+      "finnish": "Otan vitamiinit aamupalan yhteydessä.",
+      "transliteration": "O-tan VIT-a-mi-tit AMMU-pa-lan YH-tey-dessä.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I walk outside before scrolling",
+      "finnish": "Lähden ulos ennen kuin alan selata.",
+      "transliteration": "LÄH-den UL-os en-nen kuin AL-an se-la-ta.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I listen to a podcast commute",
+      "finnish": "Kuuntelen podkastin työmatkalla.",
+      "transliteration": "KUUN-tlen POD-kas-tin TYO-mat-kal-la.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I make my lunchbox ready",
+      "finnish": "Laitan eväät valmiiksi heti aamulla.",
+      "transliteration": "LAi-tan E-väät VAL-miik-si HE-ti aamul-la.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T11:39:38.977034"
+    },
+    {
+      "english": "I heat leftovers for lunch",
+      "finnish": "Lämmitän eilisruokaa lounaaksi.",
+      "transliteration": "LÄM-mi-tän EI-lis-ruo-kaa LOU-nak-si.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-02T11:39:38.977034"
     }
   ],
-  "last_updated": "2027-01-01T12:59:34.000624"
+  "last_updated": "2027-01-02T11:39:38.977034"
 }
